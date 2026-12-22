@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Food Court</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">🍽️</span> Campus<span>Food Court</span></a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#menu">Food Menu</a>
+      <a href="#cart">My Cart</a>
+      <a href="#javascript-lab">JS Lab</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="eyebrow">GOOD FOOD • GOOD MOOD</span>
+        <h1>Your campus,<br><em>your food court.</em></h1>
+        <p>Fresh favourites, easy ordering and happy moments — all in one place.</p>
+        <a class="primary-btn" href="#menu">Explore Menu <span>→</span></a>
+      </div>
+      <div class="hero-art" aria-label="Illustration of food">
+        <div class="food-orbit orbit-one"></div>
+        <div class="food-orbit orbit-two"></div>
+        <div class="hero-plate">🍛</div>
+        <span class="float-food food-one">🥤</span>
+        <span class="float-food food-two">🍟</span>
+        <span class="float-food food-three">🥪</span>
+      </div>
+    </section>
+
+    <section class="section" id="menu">
+      <div class="section-heading">
+        <div><span class="eyebrow">MADE FOR YOUR CRAVINGS</span><h2>Popular <em>menu</em></h2></div>
+        <p>Pick your favourite and add it to your cart.</p>
+      </div>
+      <div class="menu-tools">
+        <input id="searchFood" type="search" placeholder="🔎  Search food items..." aria-label="Search food items">
+        <span id="menuCount">5 delicious choices</span>
+      </div>
+      <div class="menu-grid" id="foodMenu">
+        <article class="food-card" data-name="Veg Fried Rice">
+          <div class="food-photo rice"><img src="image2.jpeg" alt="Veg Fried Rice"> <span class="food-tag">POPULAR</span></div>
+          <div class="food-info"><h3>Veg Fried Rice</h3><p>Fresh vegetables & flavourful rice</p><div class="food-bottom"><strong>₹80</strong><button class="add-btn" data-item="Veg Fried Rice">Add to cart +</button></div></div>
+        </article>
+        <article class="food-card" data-name="Chicken Biryani">
+          <div class="food-photo biryani"><img src="image1.jpeg" alt="Chicken Biryani"><span class="food-tag">CHEF'S PICK</span></div>
+          <div class="food-info"><h3>Chicken Biryani</h3><p>Aromatic rice with rich spices</p><div class="food-bottom"><strong>₹120</strong><button class="add-btn" data-item="Chicken Biryani">Add to cart +</button></div></div>
+        </article>
+        <article class="food-card" data-name="Masala Dosa">
+          <div class="food-photo dosa"><img src="image5.jpeg" alt="Masala Dosa"></div>
+          <div class="food-info"><h3>Masala Dosa</h3><p>Crispy dosa with tasty potato masala</p><div class="food-bottom"><strong>₹40</strong><button class="add-btn" data-item="Masala Dosa">Add to cart +</button></div></div>
+        </article>
+        <article class="food-card" data-name="Sandwich">
+          <div class="food-photo sandwich"><img src="image3A.jpeg" alt="Sandwich"></div>
+          <div class="food-info"><h3>Sandwich</h3><p>Toasted, fresh and satisfying</p><div class="food-bottom"><strong>₹50</strong><button class="add-btn" data-item="Sandwich">Add to cart +</button></div></div>
+        </article>
+        <article class="food-card" data-name="Fresh Juice">
+          <div class="food-photo juice"><img src="image4.jpeg" alt="Fresh Juice"></div>
+          <div class="food-info"><h3>Fresh Juice</h3><p>A cool and refreshing drink</p><div class="food-bottom"><strong>₹40</strong><button class="add-btn" data-item="Fresh Juice">Add to cart +</button></div></div>
+        </article>
+      </div>
+      <p class="empty-search" id="noResults" hidden>No food items found. Try another search.</p>
+    </section>
+
+    <section class="cart-section" id="cart">
+      <div class="cart-panel">
+        <div class="section-heading cart-heading"><div><span class="eyebrow">YOUR SELECTION</span><h2>Shopping <em>cart</em></h2></div><span class="cart-count" id="cartCount">0 items</span></div>
+        <div id="cartItems" class="cart-items"><p class="empty-cart">Your cart is empty. Add something tasty! 🍽️</p></div>
+        <div class="bill">
+          <div><span>Subtotal</span><strong id="subtotal">₹0</strong></div>
+          <div><span>GST (5%)</span><strong id="gst">₹0</strong></div>
+          <div><span>Discount (10%)</span><strong class="discount" id="discount">−₹0</strong></div>
+          <div class="grand-total"><span>Total amount</span><strong id="grandTotal">₹0</strong></div>
+          <button class="primary-btn checkout-btn" id="placeOrder">Place your order <span>→</span></button>
+          <p class="bill-note">Discount is applied to the subtotal in this lab demo.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section lab-section" id="javascript-lab">
+      <div class="section-heading"><div><span class="eyebrow">LEARN BY INTERACTING</span><h2>JavaScript <em>playground</em></h2></div><p>Try the buttons to see JavaScript concepts in action.</p></div>
+      <div class="lab-grid">
+        <article class="lab-card"><span class="lab-number">01</span><h3>Variables & Scope</h3><p>Explore <code>var</code>, <code>let</code>, <code>const</code> and different scopes.</p><button class="outline-btn" id="scopeBtn">Explore variable scope</button></article>
+        <article class="lab-card"><span class="lab-number">02</span><h3>Functions</h3><p>Run function declaration, expression, arrow function, callback and IIFE examples.</p><div class="button-wrap"><button class="small-btn" id="declarationBtn">Declaration</button><button class="small-btn" id="expressionBtn">Expression</button><button class="small-btn" id="arrowBtn">Arrow</button><button class="small-btn" id="anonymousBtn">Anonymous</button><button class="small-btn" id="iifeBtn">IIFE</button></div></article>
+        <article class="lab-card"><span class="lab-number">03</span><h3>JavaScript Events</h3><p>Test mouse, keyboard and form events. Try hovering or double-clicking below.</p><button class="event-demo" id="mouseDemo">Hover or double-click me</button><input id="eventInput" placeholder="Type here to test input event"><p class="event-output" id="eventOutput">Event messages appear here.</p></article>
+        <article class="lab-card"><span class="lab-number">04</span><h3>Event Triggers</h3><p>Trigger a click, dispatch a custom event or remove an event listener.</p><div class="button-wrap"><button class="small-btn" id="triggerBtn">Trigger event</button><button class="small-btn" id="autoAddBtn">Auto add item</button><button class="small-btn" id="removeListenerBtn">Remove listener</button><button class="small-btn" id="customEventBtn">Custom event</button></div><p class="event-output" id="triggerOutput">Waiting for an event...</p></article>
+        <article class="lab-card"><span class="lab-number">05</span><h3>Popup Boxes</h3><p>Try the browser's alert, confirm and prompt popup boxes.</p><div class="button-wrap"><button class="small-btn" id="alertBtn">Alert box</button><button class="small-btn" id="confirmBtn">Confirm order</button><button class="small-btn" id="promptBtn">Enter name</button></div><p class="event-output" id="popupOutput">Your popup result appears here.</p></article>
+        <article class="lab-card"><span class="lab-number">06</span><h3>Keyboard & Form</h3><p>Press a key, focus the field and move away to test keyboard and focus/blur events.</p><input id="keyboardInput" placeholder="Click here and press any key"><p class="event-output" id="keyboardOutput">Keyboard event: waiting...</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="brand">🍽️ Campus<span>Food Court</span></div><p> THANK YOU FOR VISITING </p><a href="#home">Back to top ↑</a></footer>
+</body>
+</html>
